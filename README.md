@@ -2,6 +2,8 @@
 
 A monthly calendar web app built for a Web Development course at Chiang Mai University (Oct 2025).
 
+**Live demo:** [calender-26db5.web.app](https://calender-26db5.web.app)
+
 ## Features
 
 - Add, edit, and delete events, with optional start and end times
